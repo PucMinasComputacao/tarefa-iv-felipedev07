@@ -1,0 +1,87 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/* Header */
+.header {
+background: #333;
+color: white;
+padding: 20px;
+display: flex;
+justify-content: space-between;
+}
+
+/* Formulário */
+.search-form input {
+padding: 5px;
+}
+
+.search-form button {
+padding: 5px 10px;
+}
+
+/* Navegação */
+.nav ul {
+display: flex;
+list-style: none;
+background: #555;
+}
+
+.nav li {
+margin: 10px;
+}
+
+.nav a {
+color: white;
+text-decoration: none;
+}
+
+/* Main */
+.main {
+padding: 20px;
+}
+
+/* Banner */
+.banner img {
+width: 100%;
+margin-bottom: 20px;
+}
+
+/* Seções */
+section {
+margin-bottom: 30px;
+}
+
+/* Cards */
+.cards {
+display: flex;
+gap: 15px;
+}
+
+.card {
+background: #eee;
+padding: 10px;
+position: relative;
+}
+
+.card img {
+display: block;
+width: 100%;
+}
+
+/* Hierarquia de seletores */
+.cards .card p {
+margin-top: 10px;
+font-weight: bold;
+}
+
+/* Footer */
+.footer {
+background: #333;
+color: white;
+text-align: center;
+padding: 15px;
+position: relative;
+}

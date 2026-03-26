@@ -1,1 +1,6 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/PZr9oUpF)
+Nome = Felipe
+Matrícula = 907016
+Proposta de projeto escolhida = Um site que apresenta de ambientes
+Descrição = Pode ser utilizado para anuncios de projetos ou compras
+![Print-da-home-page](<Captura de tela 2026-03-25 214125.png>)
+![Print do wireframe(esboço)](image.png)
